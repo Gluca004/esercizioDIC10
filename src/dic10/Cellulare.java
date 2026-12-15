@@ -6,6 +6,7 @@ public class Cellulare {
 	private double creditoDisponibile;
 	private double tariffa;
 	private int chiamateEffettuate;
+	boolean acceso = true;
 	Scanner IN = new Scanner(System.in);
 	
 	public Cellulare() {
@@ -107,6 +108,12 @@ public class Cellulare {
 			System.out.println("Operazione annullata");
 		}
 		
+	}
+	
+	public void spegnimento() {
+		acceso = false;
+		IN.close();
+	    System.exit(0);
 	}
 	
 }
