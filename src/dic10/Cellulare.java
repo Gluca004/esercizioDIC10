@@ -77,6 +77,7 @@ public class Cellulare {
 	public void Chiamata() {
 		if (creditoDisponibile > 0 && tariffa > 0) {
 			System.out.print("Digita il numero da chiamare: ");
+			IN.nextLine();
 			String Tel = IN.nextLine();
 			System.out.print("Imposta la durata della chiamata (in minuti): ");
 			int durata = IN.nextInt();
