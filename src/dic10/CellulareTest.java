@@ -10,6 +10,7 @@ public class CellulareTest {
         Cellulare cellulare = new Cellulare();
 
         String effetto;
+        while (cellulare.acceso) {
         	
         System.out.println(" ");
         System.out.println("** MENU CELLULARE **");
@@ -22,8 +23,6 @@ public class CellulareTest {
         System.out.println("6. Azzera chiamate");
         System.out.println("7. Spegni");
         System.out.print("Seleziona l'effetto da compiere: ");
-            
-            while (cellulare.acceso) {
 
             effetto = sc.nextLine();
             switch (effetto) {

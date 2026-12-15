@@ -112,8 +112,6 @@ public class Cellulare {
 	
 	public void spegnimento() {
 		acceso = false;
-		IN.close();
-	    System.exit(0);
 	}
 	
 }
