@@ -28,16 +28,11 @@ public class CellulareTest {
             switch (effetto) {
 
                 case "1":
-                    System.out.println("Si effettuano ricariche da: 5, 10 o 25€");
-                    System.out.print("Digiti l'importo richiesto: ");
-                    double importo = sc.nextDouble();
-                    cellulare.Ricarica(importo);
+                    cellulare.Ricarica();
                     break;
                     
                 case "2":
-                    System.out.print("Costo tariffa al minuto (in centesimi): ");
-                    double centesimi = sc.nextDouble();
-                    cellulare.impostaTariffa(centesimi);
+                    cellulare.impostaTariffa();
                     break;
                     
                 case "3":

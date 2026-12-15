@@ -6,6 +6,8 @@ public class Cellulare {
 	private double creditoDisponibile;
 	private double tariffa;
 	private int chiamateEffettuate;
+	public double importo;
+	public double centesimi;
 	boolean acceso = true;
 	Scanner IN = new Scanner(System.in);
 	
@@ -15,7 +17,10 @@ public class Cellulare {
 		chiamateEffettuate = 0;
 	}
 	
-	public void Ricarica(double importo) {
+	public void Ricarica() {
+		System.out.println("Si effettuano ricariche da: 5, 10 o 25€");
+        System.out.print("Digiti l'importo richiesto: ");
+        double importo = IN.nextDouble();
 		if (importo == 5) {
 			System.out.print("conferma? (1) per continuare: ");
 			String Conferma = IN.nextLine();
@@ -57,7 +62,9 @@ public class Cellulare {
 		}
 	}
 	
-	public void impostaTariffa(double centesimi) {
+	public void impostaTariffa() {
+		System.out.print("Costo tariffa al minuto (in centesimi): ");
+        double centesimi = IN.nextDouble();
 		if (centesimi > 0) {
 			tariffa = centesimi;
 			System.out.println("Tariffa impostata");
