@@ -69,18 +69,18 @@ public class Cellulare {
 	public void Chiamata() {
 		if (creditoDisponibile > 0 && tariffa > 0) {
 			System.out.print("Digita il numero da chiamare: ");
-			long Tel = IN.nextLong();
+			String Tel = IN.nextLine();
 			System.out.print("Imposta la durata della chiamata (in minuti): ");
 			int durata = IN.nextInt();
+			chiamateEffettuate = chiamateEffettuate + 1;
 			if ((durata*tariffa)/100 <= creditoDisponibile) {
 				creditoDisponibile = creditoDisponibile - durata*tariffa;
-				chiamateEffettuate = chiamateEffettuate + 1;
 				System.out.println("chiamata a: " + Tel);
 			} else {
 				creditoDisponibile = 0;
-				chiamateEffettuate = chiamateEffettuate + 1;
 				System.out.println("Chiamata interrotta: credito terminato");
 			}
+			
 		} else if (creditoDisponibile <= 0) {
 			System.out.println("Credito nullo");
 		} else if (tariffa <= 0){
