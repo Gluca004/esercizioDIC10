@@ -23,9 +23,9 @@ public class Cellulare {
         double importo = IN.nextDouble();
 		if (importo == 5) {
 			System.out.print("conferma? (1) per continuare: ");
-			String Conferma = IN.nextLine();
+			int Conferma = IN.nextInt();
 			
-			if (Conferma.equals("1")) {
+			if (Conferma == 1) {
 				creditoDisponibile = creditoDisponibile + 500;
 				System.out.println("Hai effettuato una ricarica da 5€");
 				
@@ -35,9 +35,9 @@ public class Cellulare {
 			
 		} else if (importo == 10) {
 			System.out.print("conferma? (1) per continuare: ");
-			String Conferma = IN.nextLine();
+			int Conferma = IN.nextInt();
 			
-			if (Conferma.equals("1")) {
+			if (Conferma == 1) {
 				creditoDisponibile = creditoDisponibile + 1000;
 				System.out.println("Hai effettuato una ricarica da 10€");
 				
@@ -47,9 +47,9 @@ public class Cellulare {
 			
 		} else if (importo == 25) {
 			System.out.print("conferma? (1) per continuare): ");
-			String Conferma = IN.nextLine();
+			int Conferma = IN.nextInt();
 			
-			if (Conferma.equals("1")) {
+			if (Conferma == 1) {
 				creditoDisponibile = creditoDisponibile + 2500;
 				System.out.println("Hai effettuato una ricarica da 25€");
 				
